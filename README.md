@@ -12,7 +12,7 @@ There is no numbered release yet; the first one will appear here when it is made
 
 ## Installing
 
-- **macOS**: unzip and move Project Bloom into Applications. The app is not notarized yet, so the first start needs a right-click and Open (on macOS 15 and later: System Settings, Privacy & Security, Open Anyway).
+- **macOS**: unzip and move Project Bloom into Applications. The app is signed and notarized, so it opens with a double click.
 - **Windows**: unzip and run `ProjectBloom.exe`. SmartScreen warns about an unsigned program; choose More info, then Run anyway. Keep it in a folder you can write to (not Program Files) so it can update itself.
 - **Linux**: unzip and run `./ProjectBloom.x86_64`.
 
